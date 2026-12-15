@@ -15,7 +15,7 @@ An offline iOS app that uses Apple's Security framework to generate high quality
 
 - iOS 26.0 or later.
 - Swift Playgrounds for Mac.
-# 随机数生成器
+# Random Number Generator
 
 一款离线 iOS 应用，使用 Apple Security 框架生成 高质量256 位密码学安全随机数据。
 
